@@ -12,7 +12,7 @@ API Gateway y ruteador inverso dinámico de capa 7 para microservicios con balan
 - **License**: MIT (vault default; same as sibling projects).
 
 ## Vault structure
-- `projects/custom-api-gateway/` — mirror of the future GitHub repo (canonical source).
+- `projects/custom-api-gateway/` — mirror of the GitHub repo `nedder3/custom-api-gateway` (canonical source).
 - `graphify-out/` is auto-generated: exclude from the Obsidian graph and do NOT edit by hand.
 
 ## Canonical documentation (this project)
@@ -47,5 +47,5 @@ Filtros de pre y post ruteo, políticas adaptativas de limitación de tasa (Toke
 
 ## State (scaffold created 2026-08-31)
 - No code yet. This folder is the architectural skeleton only.
-- Not yet on GitHub (the profile README links point to `github.com/nedder3`, not a real repo).
+- GitHub repo `nedder3/custom-api-gateway` created + initial scaffold pushed (main).
 - Build tooling (Maven/Gradle) and module layout TBD in the first brief.
